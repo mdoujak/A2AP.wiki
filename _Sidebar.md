@@ -1,10 +1,9 @@
 
 
 # My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Account to Account Payments][A2AP]
+  * [A2A Sequence Diagram][A2ASD]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+
+[A2AP]: https://github.com/mdoujak/A2AP/wiki/Account-to-Account-payments
+[A2ASD]: https://github.com/mdoujak/A2AP/wiki/A2A-Sequence-Diagram
