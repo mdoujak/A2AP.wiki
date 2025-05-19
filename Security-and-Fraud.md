@@ -11,7 +11,14 @@ To take full advantage of the E-ID trust infrastructure, the following functiona
 
 * customer
   * The wallet of the customer should verify the validity and integrity of both the bill VC and the trust credential of the merchant. This is optional as the real verification is handled by the bank.
+  * The proof, presented by the customer to the bank, will contain the bill VC, the trust credential of the merchant, the account VC of the bank, and the consent of the customer.
 
-
+* bank
+  * The bank will validate the proof as follows:
+    * The proof must be valid and its integrity must verify.
+    * The proof must contain all the required parts (bill, ...)
+    * The trust credential of the merchant must be belong to a trusted merchant (from a trusted ecosystem).
+    * The bill must meet the security settings of the bank (e.g. limit checks)
+    * ...
 
 ## Fraud
