@@ -6,7 +6,7 @@
     * [VC Schema: bill][bill]
     * [VC Schema: payment promise][pay]
   * [Security and Fraud][sec]
-    * [Customer][holder]
+    * [Customer][customer]
     * [Merchant][merchant]
     * [Bank][bank]
 
