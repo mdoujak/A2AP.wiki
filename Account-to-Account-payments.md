@@ -10,3 +10,20 @@ Compared to credit card payments, A2A payments in Switzerland:
 * Are push-based, initiated by the payer, reducing fraud and eliminating chargebacks.
 
 For Swiss merchants, service providers, and financial institutions, A2A payments offer a compelling alternative to card-based transactions—particularly for recurring payments, bill settlements, and e-commerce—by combining efficiency with lower cost and increased control.
+
+# A2A Process Sequence Diagram
+The following diagram gives a high level presentation of the interaction between a merchant, a holder and a bank to pay a bill. From the customers perspective this is the last step in the procurement process.
+
+
+```mermaid
+sequenceDiagram
+      accTitle: Account to Account Payment
+      accDescr: Sequence diagram for A2A using SSI technology
+
+      merchant->>holder: bill as VC offering
+      holder->>bank: VP including bill VC and account VC
+      bank->>bank: payment initiation
+      bank->>holder: payment promise as VC offering
+      holder->> merchant: VP including payment promise
+      bank->>merchant: payment over SIC
+```
