@@ -3,7 +3,7 @@
 # Account to Account Payments Wiki
 * [Account to Account Payments][A2AP]
   * [A2A Sequence Diagram][A2ASD]
-  * [VC Schema Definitions]
+  * [VC Schema Definitions][schema]
     * [VC Schema: bill][bill]
     * [VC Schema: payment promise][pay]
 
