@@ -1,6 +1,6 @@
 
 
-# My menu
+# Account to Account Payments Wiki
 * [Account to Account Payments][A2AP]
   * [A2A Sequence Diagram][A2ASD]
 
