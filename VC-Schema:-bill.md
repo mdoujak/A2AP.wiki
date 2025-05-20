@@ -2,14 +2,14 @@
 
 The following list shows which claims should be included in a bill VC:
 
-## Issuer Information
+### Issuer Information
 * issuerName – Legal name of the bill issuer (e.g. utility company)
 * issuerId – Unique identifier (e.g. DID, company number)
 * issueDate – Date the bill was issued
 * Optional claims
   * issuerAddress – Optional physical or billing address
 
-## Bill Details
+### Bill Details
 * billId – Unique identifier for the bill (invoice or reference number)
 * dueDate – Date payment is due
 * billAmount – Total amount to be paid
@@ -21,14 +21,14 @@ The following list shows which claims should be included in a bill VC:
   * lineItems – Array of individual goods/services billed (if needed)
   * attachments – URLs or hashes of related documents (e.g. PDFs)
 
-## Payment Instructions
+### Payment Instructions
 * paymentReference – Payment-specific reference for reconciliation
 * paymentMethod – probably a static string like "A2A"
 * paymentAccount – IBAN
 * Optional claims
   * paymentURL – Optional link for online payment
 
-## Trust Layer
+### Trust Layer
 credentialSchema – URI to the schema definition
 credentialSubject – Root object encapsulating the claims
 proof – Cryptographic signature data (managed by VC infrastructure)
