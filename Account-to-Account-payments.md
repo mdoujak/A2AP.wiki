@@ -20,10 +20,14 @@ sequenceDiagram
       accTitle: Account to Account Payment
       accDescr: Sequence diagram for A2A using SSI technology
 
-      merchant->>holder: bill as VC offering
-      holder->>bank: VP including bill VC and account VC
-      bank->>bank: payment initiation
-      bank->>holder: payment promise as VC offering
-      holder->> merchant: VP including payment promise
-      bank->>merchant: payment over SIC
+      participant Merchant
+      actor Holder
+      participant Bank
+
+      Merchant->>Holder: bill as VC offering
+      Holder->>Bank: VP including bill VC and account VC
+      Bank->>Bank: payment initiation
+      Bank->>Holder: payment promise as VC offering
+      Holder->> Merchant: VP including payment promise
+      Bank->>Merchant: payment over SIC
 ```
