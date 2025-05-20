@@ -8,6 +8,7 @@ To take full advantage of the E-ID trust infrastructure, the following functiona
 * merchant
   * The merchant must be a member in at least one trusted ecosystem in Switzerland. This membership enables the merchant to obtain a trust credential, to prove both identity and trustworthiness.
   * The bill VC offered by the merchant to the customer must be linked to the trust credential of the merchant (i.e. it must reference the same DID).
+  * The payment promise provided by the bank is verified by the merchant. It will only be accepted, if the bank is trusted. 
 
 * customer
   * The wallet of the customer should verify the validity and integrity of both the bill VC and the trust credential of the merchant. This is optional as the real verification is handled by the bank.
@@ -20,5 +21,15 @@ To take full advantage of the E-ID trust infrastructure, the following functiona
     * The trust credential of the merchant must be belong to a trusted merchant (from a trusted ecosystem).
     * The bill must meet the security settings of the bank (e.g. limit checks)
     * ...
+  * If the validation of the proof was successful, the bank will issue a payment promise. This promis will contain the following information:
+    * the bill
+    * the condition of the payment promise (source IBAN, destination IBAN, amount, currency)
+    * the payment promise must be linked to the trust credential of the bank
 
 ## Fraud
+The above features will make fraud particularly difficult for the following reasons:
+* The bank can identify and verify the merchant.
+* The merchant can identify and verify the bank.
+
+If a fraudster manages to phish a customer successfully the checks of the bank will make it almost impossible to abuse this payment scheme for fraudulent purposes. A successful fraudster would need to obtain fraudulent trust credentials from a trusted ecosystem. This should be extremely difficult to achieve, if the governance processes of the ecosystem are implemented correctly.
+
