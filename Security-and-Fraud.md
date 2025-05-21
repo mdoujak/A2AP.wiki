@@ -5,21 +5,30 @@ A key strength of A2A payments is the enhanced security model, especially when S
 ## Security Features
 
 To take full advantage of the E-ID trust infrastructure, the following functionality must be implemented:
-* merchant
+* Merchant
   * The merchant must be a member in at least one trusted ecosystem in Switzerland. This membership enables the merchant to obtain a trust credential, to prove both identity and trustworthiness.
+    * Both Customer and Bank will verify the DID against the trust infrastructure.
   * The bill VC offered by the merchant to the customer must be linked to the trust credential of the merchant (i.e. it must reference the same DID).
+    * The signature of the bill must link the bill and the trust credential with the same DID.
   * The payment promise provided by the bank is verified by the merchant. It will only be accepted, if the bank is trusted. 
 
-* customer
+* Customer
   * The wallet of the customer should verify the validity and integrity of both the bill VC and the trust credential of the merchant. This is optional as the real verification is handled by the bank.
   * The proof, presented by the customer to the bank, will contain the bill VC, the trust credential of the merchant, the account VC of the bank, and the consent of the customer.
 
-* bank
-  * The bank will validate the proof as follows:
-    * The proof must be valid and its integrity must verify.
-    * The proof must contain all the required parts (bill, ...)
-    * The trust credential of the merchant must be belong to a trusted merchant (from a trusted ecosystem).
-    * The bill must meet the security settings of the bank (e.g. limit checks)
+* Bank
+  * The bank must be a member in at least one trusted ecosystem in Switzerland. This membership enables the bank to obtain a trust credential, to prove both identity and trustworthiness.
+  * The bank will validate the proof presented by the customer as follows:
+    * The proof must:
+      * contain all the necessary claims (e.g. the bill)
+      * be valid
+      * integrity must verify
+      * link to the customer credential must verify
+    * the bill (from the proof( must:
+      * contain all the necessary claims (schema conformance)
+      * contain the DID of the merchant
+    * the DID of the merchant must
+      * be valid in the trust infrastucture
     * ...
   * If the validation of the proof was successful, the bank will issue a payment promise. This promis will contain the following information:
     * the bill
