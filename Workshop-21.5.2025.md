@@ -1,58 +1,56 @@
-# Workshop 21.5.2025
+# Workshop May 21, 2025
 
-## Teilnehmer
-* Michal jarmolkowicz, Swisssafe 
-* David Kauer, PostFinance 
-* Roland Cortivo, HBL
-* Thomas Zioerjen, PostFinance 
-* Tobias Christen, Migros
-* Michael Doujak, Ergon
+## Participants
+* David Kauer, PostFinance  
+* Michael Doujak, Ergon  
+* Michal Jarmolkowicz, Swisssafe  
+* Roland Cortivo, HBL  
+* Thomas Zioerjen, PostFinance  
+* Tobias Christen, Migros  
 
-entschuldigt: * Markus Ruggiero, LUKB 
-
+Excused:  
+* Markus Ruggiero, LUKB  
 
 ## Agenda
-* Einleitung 
-* Gemeinsames Vorgehen für den Workshop definieren
-* A2A Value Proposition
-* Scope/Zielsetzung für den PoC
-  * e-Commerce vs. PoS?
-    * Option: Rechnungszahlung?
-  * SIC Payment vs. Instant Payment
-  * Was soll der PoC leisten
-    * techn. Machbarkeit
-    * Kundenakzeptanz
-* Technische Architektur
-  * Wallet Entscheidung
-  * Security und Fraud
-  * Direkt vs. Zahlungsdienstleister
-* Nächste Schritte / Workshop am 03 Jun 2025
+* Introduction  
+* Define joint approach for the workshop  
+* A2A Value Proposition  
+* Scope/Objectives for the PoC  
+  * e-Commerce vs. PoS?  
+    * Option: Invoice Payment?  
+  * SIC Payment vs. Instant Payment  
+  * What should the PoC deliver  
+    * Technical feasibility  
+    * Customer acceptance  
+* Technical Architecture  
+  * Wallet decision  
+  * Security and Fraud  
+  * Direct vs. Payment Service Provider  
+* Next Steps / Workshop on June 3, 2025  
 
-# Resultate aus dem Workshop
+# Workshop Results
 
-## Ziele
+## Goals
 
-| Ziel | Beschreibung |
+| Goal | Description |
 | :--- | :--- |
-| Kosten | Das Ziel ist einen Paymentkanal zu etablieren, der für Banken und Händler finanzielle Vorteile hat, gegenüber den heutigen Lösungen.     |
-| Fraud | Fraud ist in gewissen Paymentkanälen ein akzeptiertes Problem. Der neue Kanal soll ein besonders hohes Mass an Fraud Resistenz aufweisen und darum besonders vertrauenswürdig sein. |
-| One Touch |      |
-| User Experience |      |
-| One Touch Kundenprofil |      |
+| Cost | The goal is to establish a payment channel that offers financial advantages to banks and merchants compared to today’s solutions. |
+| Fraud | Fraud is an accepted issue in certain payment channels. The new channel should exhibit a particularly high level of fraud resistance, making it especially trustworthy. |
+| One Touch |  |
+| User Experience |  |
+| One Touch Customer Profile |  |
 
+## Benefits
 
-## Nutzen
-
-| Nutzen | Beschreibung | Kunde | Retailer | Bank |
+| Benefit | Description | Customer | Retailer | Bank |
 | :--- | :--- | :-: | :-: | :-: |
-| Kundenvertrauen in digitale Zahlung | Der Zahlungskanal ist stark resisten gegen Fraud und speziell gegen Phishing Attacken. Dieser Umstand wird helfen um bei Kunden das Vertrauen in diesen Kanal zu verbessern. | x |  |  |
-| Identifikation der Akteure | Die Akteure (Retailer, Bank) müssen in der Vertrauensinfrastruktur registriert sein. Das erschwert alle Arten von Betrug. | x | x | x |
-| Transaktionsdaten Insights | Grundsätzlich ist es denkbar in einem weiteren Schritt und mit dem Consent des Kunden auch Transaktionsdetails zu teilen und Kunden so neue Lösungen und Angebote zu machen. | x |  | x |
-| Large Retailer: Einsparung Abwicklungskosten | Der Retailer kann sich direkt an diesen Zahlungskanal anhängen und so die Kosten für Intermediäre vermeiden. |  | x |  |
-| Retailer haben Einsitz im Governance Body | Retailer sind von Anfang dabei bei Design und Umsetzung des Kanals und können im Governance Gremium Einsitz nehmen und so ihre Interessen wahrnehmen. |  | x |  |
-| Zahlungsversprechen ohne PSP Kosten | Die Kosten für Zahlungsdienstleister können vermieden werden. |  | x |  |
-| Einsparung Acquirer Kosten | Die Kosten für Acquirer können vermieden werden. |  | x | x |
-| Einfluss auf E-ID / Swiyu | Die Erkenntnisse aus dem PoC können direkt ans E-ID Team weitergegeben werden um so Einfluss auf die Weiterentwicklung der Vertrauensinfrastruktur und der Swiyu Wallet zu nehmen. |  | x | x |
-| Brand Exposure für Banken | In der Wallet wird die Bankverbindung mit Logo und Details sichtbar für den Kunden. |  |  | x |
-| Bank kann Gebühren erhöhen | Der Kanal ist per se kostengünstige, weil die Intermediäre nicht mehr nötig sind. Retailer und Banken können die Einsparungen aufteilen. |  |  | x |
-
+| Customer trust in digital payments | The payment channel is highly resistant to fraud and especially phishing attacks. This will help build customer trust in this channel. | x |  |  |
+| Actor identification | The actors (retailer, bank) must be registered in the trust infrastructure. This makes all types of fraud more difficult. | x | x | x |
+| Transaction data insights | It is fundamentally conceivable to share transaction details in a further step and with customer consent, enabling new solutions and offers for customers. | x |  | x |
+| Large retailer: cost savings in processing | The retailer can connect directly to this payment channel, avoiding costs for intermediaries. |  | x |  |
+| Retailers have a seat in the governance body | Retailers are involved from the beginning in designing and implementing the channel and can represent their interests in the governance body. |  | x |  |
+| Payment guarantee without PSP costs | The costs for payment service providers can be avoided. |  | x |  |
+| Acquirer cost savings | The costs for acquirers can be avoided. |  | x | x |
+| Influence on E-ID / Swiyu | The findings from the PoC can be passed directly to the E-ID team to influence the further development of the trust infrastructure and the Swiyu wallet. |  | x | x |
+| Brand exposure for banks | In the wallet, the bank account will be visible with logo and details for the customer. |  |  | x |
+| Bank can increase fees | The channel is inherently cost-effective because intermediaries are no longer needed. Retailers and banks can share the savings. |  |  | x |
