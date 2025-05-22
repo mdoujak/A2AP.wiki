@@ -36,9 +36,9 @@ Excused:
 | :--- | :--- |
 | Cost | The goal is to establish a payment channel that offers financial advantages to banks and merchants compared to today’s solutions. |
 | Fraud | Fraud is an accepted issue in certain payment channels. The new channel should exhibit a particularly high level of fraud resistance, making it especially trustworthy. |
-| One Touch |  |
-| User Experience |  |
-| One Touch Customer Profile |  |
+| One Touch | Create a user experience where the customer can pay an invoice with just one click. |
+| User Experience | The user experience for the customer must be at least as good as with other channels. |
+| One Touch Customer Profile | TODO: write a short summary what we want to achieve here. |
 
 ## Benefits
 
