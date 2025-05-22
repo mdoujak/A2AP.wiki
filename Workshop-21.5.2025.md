@@ -26,7 +26,14 @@ Excused:
   * Wallet decision  
   * Security and Fraud  
   * Direct vs. Payment Service Provider  
-* Next Steps / Workshop on June 3, 2025  
+* Next Steps /  
+
+## Next Steps
+* We will have an hour during the OBP Workshop on June 3, 2025
+* Mike will forward the invitation to all participant of A2A
+* Mike will document the workshop and share the results with all participants
+* All participants share their github account handle with Mike
+* Michael and Mike will work on a proposal on how to achieve the PoC
 
 # Workshop Results
 
