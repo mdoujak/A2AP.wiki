@@ -54,3 +54,11 @@ Excused:
 | Influence on E-ID / Swiyu | The findings from the PoC can be passed directly to the E-ID team to influence the further development of the trust infrastructure and the Swiyu wallet. |  | x | x |
 | Brand exposure for banks | In the wallet, the bank account will be visible with logo and details for the customer. |  |  | x |
 | Bank can increase fees | The channel is inherently cost-effective because intermediaries are no longer needed. Retailers and banks can share the savings. |  |  | x |
+
+## Out of Scope
+| Topic | Description |
+| :-- | :-- |
+| Loyalty Programs | In a future version, it should be possible to have loyalty program VCs and to seamlessly include them in a one touch payment process. |
+| Tracking User Profile | Many payment channels are able to provide retailers and banks with user profiles.  |
+| Zero Touch | Zero touch payment processes e.g. subscription renewal payments are not considered. |
+| PSP Integration | The focus is on larger retailers with direct integration. |
