@@ -9,7 +9,9 @@
     * [Customer][customer]
     * [Merchant][merchant]
     * [Bank][bank]
-* [Workshops][20250521]
+* Workshops
+  * [Workshop 21.5.2025][20250521]
+    * [Workshop Photos 21.5.2025][20250521Photos]
 
 [A2AP]: https://github.com/mdoujak/A2AP/wiki/Account-to-Account-payments
 [bill]: https://github.com/mdoujak/A2AP/wiki/VC-Schema:-bill
@@ -20,3 +22,4 @@
 [merchant]: https://github.com/mdoujak/A2AP/wiki/Merchant
 [bank]: https://github.com/mdoujak/A2AP/wiki/Bank
 [20250521]: https://github.com/mdoujak/A2AP/wiki/Workshop-21.5.2025
+[20250521Photos]: https://github.com/mdoujak/A2AP/wiki/Workshop-May-21,-2025-Photos
