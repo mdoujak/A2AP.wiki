@@ -29,7 +29,7 @@ Excused:
 * Next Steps /  
 
 ## Next Steps
-* We will have an hour during the OBP Workshop on June 3, 2025
+* We will have an hour during the OBP Workshop on June 4, 2025
 * Mike will forward the invitation to all participant of A2A
 * Mike will document the workshop and share the results with all participants
 * All participants share their github account handle with Mike
