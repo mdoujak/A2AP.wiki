@@ -24,10 +24,10 @@ sequenceDiagram
       actor Holder
       participant Bank
 
-      Merchant->>Holder: bill as VC offering
-      Holder->>Bank: VP including bill VC and account VC
+      Merchant->>Holder: invoice as VC offering
+      Holder->>Bank: VP including invoice VC and account VC
       Bank->>Bank: payment initiation
       Bank->>Holder: payment promise as VC offering
       Holder->> Merchant: VP including payment promise
-      Bank->>Merchant: payment over SIC
+      Bank->>Merchant: payment execution over SIC
 ```
