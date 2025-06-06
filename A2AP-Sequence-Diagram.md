@@ -19,7 +19,7 @@ sequenceDiagram
       merchant->>+mssi: Request payment with invoice data
 
       note over merchant, bank: this is where the A2AP simulation starts. 
-      mssi->>Holder: Merchant presents **QR Code** to Holder.<br/>This is an offer for a VC
+      mssi->>Holder: Merchant presentsQR Code** o Holder.<br/>This is an offer for a VC
       Holder->>mssi: Customer accepts the VC offer containing the invoice.
       mssi->>Holder: deliver invoice VC and<br/>**QR Code** to request the payment promise
 
