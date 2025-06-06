@@ -13,7 +13,7 @@ sequenceDiagram
       participant bssi as Bank SSI Actor
       participant bank as Bank Payment API
 
-      note over merchant, bank: Initiation of the flow starts with the payment selection on the checkout page. \\The customer select the A2AP rail.
+      note over merchant, bank: Initiation of the flow starts with the payment selection on the checkout page. \\ The customer select the A2AP rail.
 
       merchant->>mssi: deliver invoice
       mssi->>Holder: invoice as VC offering
