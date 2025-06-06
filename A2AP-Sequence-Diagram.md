@@ -37,6 +37,7 @@ sequenceDiagram
             note over merchant, bank: The Bank now presents another QR Code to offer the payment promise to the Holder 
             bssi->>Holder: payment promise as VC offering
             Holder->>bssi: Accept payment promise VC
+            bssi->>Holder: Deliver payment promise VC
       end
 
       note over merchant, bank: Now we can finally read the QR Code from above and present the Payment Promise to the Merchant
