@@ -21,19 +21,20 @@ sequenceDiagram
       mssi->>Holder: Merchant presents QR Code to the Holder.<br/>This is an offer for a VC
       Holder->>Holder: Customer accepts the VC offer containing the invoice.
 
-      note over merchant, bank: Phase 1: The Holder connects to the Bank<br/>to authenticate with Bank ID VC and<br/>present the invoice VC
-      Holder->>bssi: Start invoice upload flow
-      bssi->>Holder: present QR Code to request VP of Bank ID and Invoice
-      Holder->>bssi: Present VP including invoice VC and Bank ID to the Bank
-      bssi->>bssi: Present a QR Code to request Proof of the payment promise
+      rect rgb(204,255,255)
+            note over merchant, bank: Phase 1: The Holder connects to the Bank<br/>to authenticate with Bank ID VC and<br/>present the invoice VC
+            Holder->>bssi: Start invoice upload flow
+            bssi->>Holder: present QR Code to request VP of Bank ID and Invoice
+            Holder->>bssi: Present VP including invoice VC and Bank ID to the Bank
+            bssi->>bssi: Present a QR Code to request Proof of the payment promise
 
-      note over merchant, bank: The authentication was successful, <br/>the validation of the invoice and the Merchant were successful, and <br/>the Bank now processes the invoice.
-      bssi->>bssi: payment initiation
+            note over merchant, bank: The authentication was successful, <br/>the validation of the invoice and the Merchant were successful, and <br/>the Bank now processes the invoice.
+            bssi->>bssi: payment initiation
 
-      note over merchant, bank: This step is outside the PoC simulation
-      bssi->>bank: request payment promise from payment API at the Bank
-      bank->>bssi: response with payment promise details
-
+            note over merchant, bank: This step is outside the PoC simulation
+            bssi->>bank: request payment promise from payment API at the Bank
+            bank->>bssi: response with payment promise details
+      end
       note over merchant, bank: The Bank now presents another QR Code to offer the payment promise to the Holder 
       bssi->>Holder: payment promise as VC offering
 
