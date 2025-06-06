@@ -34,9 +34,9 @@ sequenceDiagram
             note over merchant, bank: This step is outside the PoC simulation
             bssi->>bank: request payment promise from payment API at the Bank
             bank->>bssi: response with payment promise details
+            note over merchant, bank: The Bank now presents another QR Code to offer the payment promise to the Holder 
+            bssi->>Holder: payment promise as VC offering
       end
-      note over merchant, bank: The Bank now presents another QR Code to offer the payment promise to the Holder 
-      bssi->>Holder: payment promise as VC offering
 
       note over merchant, bank: Now we can finally read the QR Code from above and present the Payment Promise to the Merchant
       Holder->> mssi: VP including payment promise
