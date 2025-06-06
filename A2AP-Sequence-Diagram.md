@@ -7,11 +7,11 @@ sequenceDiagram
       accTitle: Account to Account Payment
       accDescr: Sequence diagram for A2A using SSI technology
 
-      participant Merchant Checkout API as merch
-      participant Merchant SSI Actor
+      participant "Merchant Checkout API" as merchant
+      participant "Merchant SSI Actor" as mssi
       actor Holder
-      participant Bank SSI Actor
-      participant Bank Payment API
+      participant "Bank SSI Actor" as bssi
+      participant "Bank Payment API" as bank
 
       merch->>Holder: invoice as VC offering
       Holder->>Bank: VP including invoice VC and account VC
