@@ -15,7 +15,7 @@ sequenceDiagram
 
       note over merchant, bank: Initiation of the flow starts with the payment selection on the checkout page.<br/>The customer select the A2AP rail.
       Holder->>merchant: Pay with A2AP
-      merchant->>mssi: deliver invoice
+      merchant->>mssi: Reqeust payment with invoice data
 
       note over merchant, bank: this is where the A2AP simulation starts. 
       mssi->>Holder: Merchant presents QR Code to the Holder.<br/>This is an offer for a VC
