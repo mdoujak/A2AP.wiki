@@ -21,7 +21,7 @@ sequenceDiagram
       mssi->>Holder: Merchant presents QR Code to the Holder.<br/>This is an offer for a VC
       Holder->>Holder: Customer accepts the VC offer containing the invoice.
 
-      rect rgb(204,255,255)
+      rect rgb(164,196,0)
             note over merchant, bank: This part of the flow uses a different Window or an Overlay of the current window.<br/>In a mobile-only situation this could also be achieved with app switches.<br/>The Holder connects to the Bank<br/>to authenticate with Bank ID VC and<br/>present the invoice VC
             Holder->>bssi: Start invoice upload flow
             bssi->>Holder: present QR Code to request VP of Bank ID and Invoice
@@ -40,6 +40,9 @@ sequenceDiagram
 
       note over merchant, bank: Now we can finally read the QR Code from above and present the Payment Promise to the Merchant
       Holder->> mssi: VP including payment promise
+
+      note over merchant, bank: Now we can finally read the QR Code from above and present the Payment Promise to the Merchant
+      mssi->>merchant: Response on the intial request with data a extracted from the payment promise
 
       note over merchant, bank: This step is out of scope of the PoC.<br/>It is done some time after the payment promise was issued.<br/>maybe a batch process during the night.  
       bssi->>mssi: payment execution over SIC
