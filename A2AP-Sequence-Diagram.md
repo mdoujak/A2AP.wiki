@@ -20,11 +20,26 @@ sequenceDiagram
       note over merchant, bank: this is where the A2AP simulation starts. 
       mssi->>Holder: Merchant presents QR Code to the Holder.<br/>This is an offer for a VC
       Holder->>Holder: Customer accepts the VC offer containing the invoice.
-      note over merchant, bank: Phase 1: The Holder connects to the Bank<br/>to authenticate with Bank ID VC and<br/>present the invoice VC 
-      Holder->>bssi: VP including invoice VC and account VC to the Bank
-      note over merchant, bank: The authentication was successful, the validation of the invoice and the Merchant were successful, and the Bank now processes the invoice.
+
+      note over merchant, bank: Phase 1: The Holder connects to the Bank<br/>to authenticate with Bank ID VC and<br/>present the invoice VC
+      Holder->>bssi: Start invoice upload flow
+      bssi->>Holder: present QR Code to request VP of Bank ID and Invoice
+      Holder->>bssi: Present VP including invoice VC and Bank ID to the Bank
+      bssi->>bssi: Present a QR Code to request Proof of the payment promise
+
+      note over merchant, bank: The authentication was successful, <br/>the validation of the invoice and the Merchant were successful, and <br/>the Bank now processes the invoice.
       bssi->>bssi: payment initiation
+
+      note over merchant, bank: This step is outside the PoC simulation
+      bssi->>bank: request payment promise from payment API at the Bank
+      bank->>bssi: response with payment promise details
+
+      note over merchant, bank: The Bank now presents another QR Code to offer the payment promise to the Holder 
       bssi->>Holder: payment promise as VC offering
+
+      note over merchant, bank: Now we can finally read the QR Code from above and present the Payment Promise to the Merchant
       Holder->> mssi: VP including payment promise
+
+      note over merchant, bank: This step is out of scope of the PoC.<br/>It is done some time after the payment promise was issued.<br/>maybe a batch process during the night.  
       bssi->>mssi: payment execution over SIC
 ```
