@@ -14,7 +14,7 @@ sequenceDiagram
       participant bank as Bank Payment API
 
       note over merchant, bank: Initiation of the flow starts with the payment selection on the checkout page.<br/>The customer select the A2AP rail.
-
+      Holder->>merchant: Pay with A2AP
       merchant->>mssi: deliver invoice
 
       note over merchant, bank: this is where the A2AP simulation starts. 
