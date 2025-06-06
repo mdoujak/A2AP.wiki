@@ -20,25 +20,25 @@ sequenceDiagram
 
       note over merchant, bank: this is where the A2AP simulation starts. 
       mssi->>Holder: Merchant presents QR Code of Holder.<br/>This is an offer for a VC
-      Holder->>mssi: Customer accepts the VC offer containing the invoice.
-      mssi->>Holder: deliver invoice VC and<br/>QR Code to request the payment promise
+      Holder->>mssi: Customer accepts the VC offer
+      mssi->>Holder: deliver invoice VC and<br/>QR Code to request payment promise
 
       rect rgb(164,196,0)
             note over merchant, bank: This part of the flow uses a different Window or an Overlay of the current window.<br/>In a mobile-only situation this could also be achieved with app switches.<br/>The Holder connects to the Bank<br/>to authenticate with Bank ID VC and<br/>present the invoice VC
             Holder->>bssi: Start invoice upload flow
-            bssi->>Holder: QR Code to request VP of Bank ID and Invoice
+            bssi->>Holder: QR Code to request Bank ID and Invoice
             Holder->>bssi: Present VP with invoice VC and Bank ID
 
             note over merchant, bank: The authentication was successful, <br/>the validation of the invoice and the Merchant were successful, and <br/>the Bank now processes the invoice.
             bssi->>bssi: validate Bank ID and invoice VC
 
             note over merchant, bank: This step is outside the PoC simulation
-            bssi->>bank: request payment promise from payment API 
-            bank->>bssi: response with payment promise details
+            bssi->>bank: request payment promise from API 
+            bank->>bssi: returns payment promise details
             note over merchant, bank: The Bank now presents another QR Code to offer the payment promise to the Holder 
-            bssi->>Holder: QR Code to offer payment promise
-            Holder->>bssi: Accept payment promise VC
-            bssi->>Holder: Deliver payment promise VC
+            bssi->>Holder: QR Code offers payment promise
+            Holder->>bssi: Accept payment promise
+            bssi->>Holder: Deliver payment promise
       end
 
       note over merchant, bank: Now we can finally read the QR Code from above and present the Payment Promise to the Merchant
