@@ -14,9 +14,11 @@ sequenceDiagram
       participant bssi as Bank SSI Actor
       participant bank as Bank Payment API
 
-      note over merchant, bank: Initiation of the flow starts with the payment selection on the checkout page.<br/>The customer select the A2AP rail.
-      Holder->>merchant: Pay with A2AP
-      merchant->>+mssi: Request payment with invoice data
+      rect rgb(255,211,92)
+            note over merchant, bank: Initiation of the flow starts with the payment selection on the checkout page.<br/>The customer select the A2AP rail.
+            Holder->>merchant: Pay with A2AP
+            merchant->>+mssi: Request payment with invoice data
+      end
 
       note over merchant, bank: this is where the A2AP simulation starts. 
       mssi->>Holder: Merchant presents QR Code of Holder.<br/>This is an offer for a VC
@@ -50,9 +52,13 @@ sequenceDiagram
       note over merchant, bank: Now we can finally read the QR Code from above and present the Payment Promise to the Merchant
       mssi->>-merchant: Response on the intial request<br/>with data extracted from the payment promise
 
-      note over merchant, bank: This step is out of scope of the PoC.<br/>It is done some time after the payment promise was issued.<br/>maybe a batch process during the night.  
-      bssi->>mssi: payment execution over SIC
+      rect rgb(255,211,92)
+            note over merchant, bank: This step is out of scope of the PoC.<br/>It is done some time after the payment promise was issued.<br/>maybe a batch process during the night.  
+            bssi->>mssi: payment execution over SIC
+       end
 ```
 
 
 The part with the green background color is the communication between Holder and Bank. The initial steps and the remainder of the flow are the communication between Holder and Merchant.
+
+The parts with yellow color are out of scope of the PoC.
