@@ -52,3 +52,6 @@ sequenceDiagram
       note over merchant, bank: This step is out of scope of the PoC.<br/>It is done some time after the payment promise was issued.<br/>maybe a batch process during the night.  
       bssi->>mssi: payment execution over SIC
 ```
+
+
+The part with the green background color is the communication between Holder and Bank. The initial steps and the remainder of the flow are the communication between Holder and Merchant.
