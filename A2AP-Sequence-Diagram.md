@@ -22,7 +22,7 @@ sequenceDiagram
       Holder->>Holder: Customer accepts the VC offer containing the invoice.
 
       rect rgb(204,255,255)
-            note over merchant, bank: Phase 1: The Holder connects to the Bank<br/>to authenticate with Bank ID VC and<br/>present the invoice VC
+            note over merchant, bank: This part of the flow uses a different Window or an Overlay of the current window.<br/>In a mobile-only situation this could also be achieved with app switches.<br/>The Holder connects to the Bank<br/>to authenticate with Bank ID VC and<br/>present the invoice VC
             Holder->>bssi: Start invoice upload flow
             bssi->>Holder: present QR Code to request VP of Bank ID and Invoice
             Holder->>bssi: Present VP including invoice VC and Bank ID to the Bank
