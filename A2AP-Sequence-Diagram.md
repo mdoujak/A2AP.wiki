@@ -13,10 +13,11 @@ sequenceDiagram
       participant bssi as Bank SSI Actor
       participant bank as Bank Payment API
 
+      merchant->>mssi: deliver invoice
       mssi->>Holder: invoice as VC offering
       Holder->>bssi: VP including invoice VC and account VC
       bssi->>bssi: payment initiation
-      bank->>Holder: payment promise as VC offering
+      bssi->>Holder: payment promise as VC offering
       Holder->> mssi: VP including payment promise
       Bank->>mssi: payment execution over SIC
 ```
