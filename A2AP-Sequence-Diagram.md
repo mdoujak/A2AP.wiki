@@ -1,8 +1,15 @@
 # A2A Process Sequence Diagram
 
-The following diagram gives a high level presentation of the interaction between a merchant, a holder and a bank to pay a bill. From the customers perspective this is the last step in the procurement process.
+The following diagram gives a high-level presentation of the interaction between a merchant, a holder, and a bank to pay during the checkout. The diagram delineates the scope of the "demonstrator" and shows which roles are in scope and which are not.
 
 ![Demonstrator Scope](https://github.com/mdoujak/A2AP/blob/main/A2AP_DemonstratorScope.jpg)
+
+The following roles are used:
+* Merchant: exposes an API that starts the checkout over the new payment rail and at the end receives the proof of order confirmation from the customer (holder).
+* Merchant Simulator: component that simulates the merchant and interacts with the holder's wallet on behalf of the merchant.
+* Holder: customer of the merchant that wants to checkout from the online web shop or the PoS.
+* Bank Simulator: component that simulates the bank and interacts with the holder's wallet on behalf of the bank.
+* Bank: exposes an API ro receive pamynet orders and respond with an order confirmation.
 
 # Sequence Diagram
 
@@ -15,9 +22,9 @@ sequenceDiagram
       accDescr: Sequence diagram for A2A using SSI technology
 
       participant merchant as Merchant Checkout API
-      participant mssi as Merchant SSI Actor
+      participant mssi as Merchant Simulator
       actor Holder
-      participant bssi as Bank SSI Actor
+      participant bssi as Bank Simulator
       participant bank as Bank Payment API
 
       rect rgb(255,211,92)
