@@ -2,8 +2,7 @@
 
 The following diagram gives a high level presentation of the interaction between a merchant, a holder and a bank to pay a bill. From the customers perspective this is the last step in the procurement process.
 
-![Demonstrator Scope](https://github.com/mdoujak/A2AP/blob/main/GoalsBenefitScope.jpg)
-
+![Demonstrator Scope](https://github.com/mdoujak/A2AP/blob/main/A2AP_DemonstratorScope.jpg)
 
 # Sequence Diagram
 
